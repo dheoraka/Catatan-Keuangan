@@ -1,0 +1,50 @@
+{
+  "name": "VAULT × Seruma — Liquid Wallet",
+  "short_name": "VAULT",
+  "description": "Aplikasi pencatat keuangan keluarga bergaya Liquid Glass, offline-ready dengan shortcut Android.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060906",
+  "theme_color": "#060906",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Catat Transaksi Cepat",
+      "short_name": "Tambah",
+      "description": "Langsung buka form catat pemasukan atau pengeluaran",
+      "url": "./index.html#/tambah",
+      "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Input Cepat Chat AI",
+      "short_name": "Chat AI",
+      "description": "Catat transaksi pakai kalimat bahasa Indonesia",
+      "url": "./index.html#/ai",
+      "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Scan Struk Belanja",
+      "short_name": "Scan Struk",
+      "description": "Ambil foto struk dan catat transaksi",
+      "url": "./index.html#/scan",
+      "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Cek Utang & Jatuh Tempo",
+      "short_name": "Utang",
+      "description": "Lihat tagihan kartu kredit, PayLater, dan rutin",
+      "url": "./index.html#/utang",
+      "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
